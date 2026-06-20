@@ -1,15 +1,10 @@
 {
-  "devDependencies": {
-    "@minecraft/server": "^2.1.0-beta.1.21.90-stable",
-    "@minecraft/server-ui": "^2.0.0"
-<<<<<<< HEAD
-  }
-=======
+  "scripts": {
+    "build": "esbuild $(find src -name '*.ts') --outdir=skyline_dir",
+    "watch": "esbuild $(find src -name '*.ts') --outdir=skyline_dir --watch"
   },
   "dependencies": {
-    "@minecraft/server": "^2.0.0",
+    "@minecraft/server": "^2.6.0",
     "@minecraft/server-ui": "^2.0.0"
-  },
-  "type": "module"
->>>>>>> 8da3804 (New beta)
+  }
 }
